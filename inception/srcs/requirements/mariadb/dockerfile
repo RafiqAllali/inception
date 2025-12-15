@@ -1,0 +1,10 @@
+FROM debian:bookworm
+
+RUN apt update && apt upgrade -y && \
+    apt-get install -y mariadb-server mariadb-client && \
+    rm -rf /var/lib/apt/lists/*
+
+COPY tools/mariadb.sh /mariadb.sh
+RUN chmod +x /mariadb.sh
+
+ENTRYPOINT ["./mariadb.sh"]

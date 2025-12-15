@@ -1,0 +1,22 @@
+# Prerequisites
+.env
+.venv
+env/
+venv/
+
+# Secrets and Credentials (CRITICAL for Inception)
+secrets/
+credentials.txt
+db_password.txt
+db_root_password.txt
+*.key
+*.crt
+*.pem
+*.password
+
+# Docker & System junk
+docker-compose.override.yml
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
